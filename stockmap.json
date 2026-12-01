@@ -1959,6 +1959,11 @@
     "sector": "Commercial Banks",
     "internalSector": "Banking SubIndex"
   },
+  "RBBD89": {
+    "name": "6% RBBL Debenture 2089",
+    "sector": "Commercial Banks",
+    "internalSector": "Banking SubIndex"
+  },
   "RBCL": {
     "name": "Rastriya Beema Company Limited",
     "sector": "Non Life Insurance",
